@@ -8,7 +8,7 @@ A free, self-binding block for the feeds that hijack your attention — on iPhon
 |---|---|---|
 | Instagram | [sites/instagram.md](sites/instagram.md) | DMs + search (feed / Reels / Explore grid killed) |
 | LinkedIn | [sites/linkedin.md](sites/linkedin.md) | Messaging + Jobs (home feed killed) |
-| Facebook | [sites/facebook.md](sites/facebook.md) | Messenger, Marketplace (feed / Reels / Watch killed) |
+| Facebook | [sites/facebook.md](sites/facebook.md) | Messages + search (feed / Reels / Watch / Stories killed) |
 | Bluesky | [sites/bluesky.md](sites/bluesky.md) | DMs (Following / Discover feeds killed) |
 | YouTube | [sites/youtube.md](sites/youtube.md) | Subscriptions, search, channels (home page / Shorts killed) |
 
@@ -118,7 +118,7 @@ _Pick the **one browser you'll use for these sites** (e.g. Arc) and set it up th
 
 **4.3 Add every site's path blocks.**
 - ☐ LeechBlock NG → Block Set → "Sites to block" → add the **path blocks** from each site guide's **Part 4**. Mind each guide's "keep reachable" list — don't block those paths.
-- ☐ Some guides also set a **"Redirect to this URL instead"** for their block set (Bluesky → DMs, Instagram → DMs, YouTube → Subscriptions). Set it where the guide says: a blocked click then lands you somewhere harmless instead of on a block page you're tempted to argue with.
+- ☐ Some guides also set a **"Redirect to this URL instead"** for their block set (Bluesky → DMs, Instagram → DMs, Facebook → Messages, YouTube → Subscriptions). Set it where the guide says: a blocked click then lands you somewhere harmless instead of on a block page you're tempted to argue with.
   _Two bits of LeechBlock syntax the guides lean on: patterns match by **prefix** (so `site.com/reels` covers `/reels/anything`), and a `+` prefix marks an **exception that beats a block**. That's what lets YouTube block its whole domain and allow watch pages back — see its guide. If a set has a redirect target, make sure that target is itself excepted, or it'll bounce in a loop._
   ⚠️ **Path blocking only works where the feed has its own URL.** Where a feed shares a page with something you're keeping — Instagram's Explore and its search box are literally the same page — a path block takes both. Those cases are handled with page-scoped cosmetic rules in 4.2 instead; the site guide says which applies.
 
