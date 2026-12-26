@@ -1,6 +1,6 @@
 # Facebook — block values
 
-The site-specific values to plug into the method in the [main README](../README.md). Each heading maps to a Part there.
+The site-specific values to plug into the method in the [main README](../../../../README.md). Each heading maps to a Part there.
 
 ## What to block vs keep
 

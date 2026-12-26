@@ -6,11 +6,13 @@ A free, self-binding block for the feeds that hijack your attention — on iPhon
 
 | Site | Values guide | What you keep on the Mac |
 |---|---|---|
-| Instagram | [sites/instagram.md](sites/instagram.md) | DMs + search (feed / Reels / Explore grid killed) |
-| LinkedIn | [sites/linkedin.md](sites/linkedin.md) | Messaging + Jobs (home feed killed) |
-| Facebook | [sites/facebook.md](sites/facebook.md) | Messenger, Marketplace (feed / Reels / Watch killed) |
-| Bluesky | [sites/bluesky.md](sites/bluesky.md) | DMs (Following / Discover feeds killed) |
-| YouTube | [sites/youtube.md](sites/youtube.md) | Subscriptions, search, channels (home page / Shorts killed) |
+| Instagram | [instagram.md](skills/kill-the-feed/references/sites/instagram.md) | DMs + search (feed / Reels / Explore grid killed) |
+| LinkedIn | [linkedin.md](skills/kill-the-feed/references/sites/linkedin.md) | Messaging + Jobs (home feed killed) |
+| Facebook | [facebook.md](skills/kill-the-feed/references/sites/facebook.md) | Messenger, Marketplace (feed / Reels / Watch killed) |
+| Bluesky | [bluesky.md](skills/kill-the-feed/references/sites/bluesky.md) | DMs (Following / Discover feeds killed) |
+| YouTube | [youtube.md](skills/kill-the-feed/references/sites/youtube.md) | Subscriptions, search, channels (home page / Shorts killed) |
+
+**Want Claude to do it?** The [`kill-the-feed` skill](skills/kill-the-feed/SKILL.md) runs this whole setup with computer use. To install it for Claude Code on your Mac, run this from the repo: `mkdir -p ~/.claude/skills && ln -s "$PWD/skills/kill-the-feed" ~/.claude/skills/kill-the-feed`
 
 _This README is the **method** — the steps you do once. Each site guide holds the **values** you plug into those steps (which domains, which app category, which feed-killer rules). **Adding a site later = add its values to each Part below.** When a step says "for each site," pull the values from every guide in the table above._
 
